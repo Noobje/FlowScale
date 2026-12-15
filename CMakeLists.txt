@@ -38,7 +38,10 @@ if (WIN32)
     add_executable(FlowScale WIN32 ${FS_APP_SRC} ${FS_UTIL_SRC})
 
     # Embedded comctl32-v6 manifest (themed dark native controls) + version info.
+    # FlowScale.rc already embeds FlowScale.manifest as resource ID 1.
+    # Disable link.exe's automatic manifest generation to avoid duplicate RT_MANIFEST.
     target_sources(FlowScale PRIVATE src/app/FlowScale.rc)
+    target_link_options(FlowScale PRIVATE /MANIFEST:NO)
 
     # Sources include their headers as "mod/Header.h" relative to src/.
     target_include_directories(FlowScale PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/src")

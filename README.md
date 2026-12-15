@@ -4,7 +4,7 @@
 
 **Open frame generation & scaling for Windows** — a free, open-source alternative to Lossless
 Scaling, built on Direct3D 11 compute shaders, with an optional **neural engine** (ONNX Runtime)
-for ML upscaling and ML frame interpolation that you can train yourself.   ff
+for ML upscaling and ML frame interpolation that you can train yourself.
 
 FlowScale captures any window (or an entire monitor), upscales it to fill your screen, and can
 generate intermediate frames to multiply motion smoothness — the same core idea as Lossless
